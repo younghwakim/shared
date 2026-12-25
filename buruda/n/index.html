@@ -492,7 +492,6 @@ button.tpl, button.primary-tpl { font-family: inherit; }
   // ── 설치 안내: 안드로이드는 Google Play, 아이폰은 App Store ──
   var IS_IOS = /iPad|iPhone|iPod/.test(navigator.userAgent)
     || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  // 플레이: Install Referrer 의 utm 이 콘솔 「획득」에 잡힌다. 애플: ct 는 App Analytics 캠페인 토큰(pt)이 있어야 잡힌다 — pt 는 사람이 ASC 에서 받아 넣는다(USER-TODO).
   var STORE = IS_IOS
     ? APP_STORE + '?ct=qrweb&mt=8'
     : PLAY_STORE + '&referrer=' + encodeURIComponent('utm_source=qrweb&utm_medium=card&utm_campaign=sent');
