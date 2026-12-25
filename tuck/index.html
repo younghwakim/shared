@@ -393,7 +393,6 @@
   function submit(){
     var i=PINS.indexOf(typed);
     if(i>=0){openDrawer(i);return}
-    // 틀린 번호는 그것뿐이다. 다른 길을 권하지 않는다(특허 메모 infra/services/tuck.json)
     screenEl.classList.remove('shake');void screenEl.offsetWidth;screenEl.classList.add('shake');setMsg(UI[LANG].wrong,true);
     later(function(){typed='';paintDots();busy=false},500);
   }
